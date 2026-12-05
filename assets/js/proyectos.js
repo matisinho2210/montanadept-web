@@ -9,6 +9,8 @@
  * - Ruta vacía ("") = se muestra un bloque gris "pendiente".
  * - logo: (opcional) ruta al logo del cliente, ej. "assets/img/logos-clientes/fuku.svg".
  *   Si está, se usa en la navegación Anterior / Siguiente en vez del nombre.
+ * - manual: (opcional) ruta a la versión web del manual de marca, ej. "proyectos/shawi/".
+ *   Si está, la ficha muestra el botón "Ver manual de marca".
  * - videos[]: archivo .mp4 (ruta relativa) o link de YouTube / Vimeo.
  *   Con [] no se muestra ningún bloque de video.
  * - portadaSize: [ancho, alto] en píxeles de la portada (opcional; evita saltos de layout).
@@ -253,7 +255,8 @@ window.PROYECTOS = [
     logo: "assets/img/logos-clientes/shawi.svg",
     cliente: "Shawi",
     rubro: "Comida árabe",
-    anio: "",
+    anio: "2026",
+    manual: "proyectos/shawi/",
     categorias: ["Branding", "Redes sociales"],
     servicios: [],
     descripcion: "Creamos la marca desde cero, con logo, identidad y visuales. Después seguimos con el contenido para redes, con sesiones de fotos todos los meses.",
