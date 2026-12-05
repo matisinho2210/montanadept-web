@@ -866,3 +866,15 @@ html.curtain-in.blinds-ready::after { display: none; }
 
 .blinds, html.curtain-in::after { bottom: auto; height: 100vh; height: 100lvh; }
 html:has(.blinds.is-closing), html:has(.blinds.is-closing) body, html:has(.blinds.is-covering), html:has(.blinds.is-covering) body, html.curtain-in:not(.blinds-ready), html.curtain-in:not(.blinds-ready) body { background: var(--blinds-color); }
+
+
+/* ---------- ficha: botón al manual de marca (campo `manual` en proyectos.js) ---------- */
+.fx-manual {
+  display: inline-flex; align-items: center; gap: 24px; margin-top: 24px;
+  padding: 14px 18px; border: 1px solid var(--ink); color: var(--ink);
+  font: 500 13px/1 var(--f-mono); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; white-space: nowrap;
+  transition: background-color .2s ease, color .2s ease;
+}
+.fx-manual span[aria-hidden] { display: inline-block; transition: transform .2s ease; }
+.fx-manual:hover, .fx-manual:focus-visible { background: var(--accent); color: var(--ink); }
+.fx-manual:hover span[aria-hidden] { transform: translateX(4px); }
