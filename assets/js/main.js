@@ -1028,7 +1028,9 @@
                 '<div><dt class="mono">Tipo</dt><dd>' + tipoHTML + '</dd></div>' +
                 '<div><dt class="mono">Instagram</dt><dd>' + ig + '</dd></div>' +
               '</dl></div>' +
-              '<div class="fx-block fx-block--info"><h2 class="fx-label mono">[ Info ]</h2><p class="fx-body">' + esc(p.descripcion) + '</p></div>' +
+              '<div class="fx-block fx-block--info"><h2 class="fx-label mono">[ Info ]</h2><p class="fx-body">' + esc(p.descripcion) + '</p>' +
+                (p.manual ? '<a class="fx-manual mono" href="' + esc(base + p.manual) + '"><span>Ver manual de marca</span><span aria-hidden="true">→</span></a>' : '') +
+              '</div>' +
             '</div>' +
             (destino ? '<p class="fx-link mono"><a href="#' + destino + '">' + verTxt + ' <span aria-hidden="true">↓</span></a></p>' : '') +
             minisHTML +
